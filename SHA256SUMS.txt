@@ -1,0 +1,2 @@
+20e414e630534e94bbe54b07947134e96b11a97bfb9a441e34504a6719bb2eab  VolyaSetup-1.0.4.exe
+450b7ec7f575b81a34d0cebe7a4931b13ad2c1b61d4152bb656a6aa78ecbbf2b  Volya-1.0.4-portable.zip
